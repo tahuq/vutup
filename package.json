@@ -1,0 +1,5 @@
+{
+  "name": "vutup",
+  "version": "0.1.0",
+  "description": "Exdate apply checks for calendar files (typescript, single file, no dependencies)"
+}
